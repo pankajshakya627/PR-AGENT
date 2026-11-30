@@ -11,7 +11,7 @@ langchain-core>=0.2.0
 langgraph>=0.2.0
 langfuse>=3.0.0
 streamlit-authenticator
-bcrypt>=4.0.0
+bcrypt>=5.0.0
 pylint
 bandit
-langchain-nvidia-ai-endpoints>=0.1.0
+langchain-nvidia-ai-endpoints>=1.4.0
