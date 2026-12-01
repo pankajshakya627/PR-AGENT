@@ -1,17 +1,17 @@
 # Older clients can forward inbound MCP credentials to downstream servers.
-fastmcp>=4.1.1
+fastmcp>=4.2.6
 python-dotenv
 PyGithub
 PyYAML
-pydantic>=2.0.0
-streamlit>=1.29.0
-langchain-openai>=0.1.0
-langchain-anthropic>=0.1.0
-langchain-core>=0.2.0
-langgraph>=0.2.0
-langfuse>=3.0.0
+pydantic>=2.14.4
+streamlit>=1.67.0
+langchain-openai>=1.8.5
+langchain-anthropic>=1.7.13
+langchain-core>=1.8.5
+langgraph>=1.2.24
+langfuse>=5.2.0
 streamlit-authenticator
 bcrypt>=5.0.0
 pylint
 bandit
-langchain-nvidia-ai-endpoints>=1.4.0
+langchain-nvidia-ai-endpoints>=1.5.0
